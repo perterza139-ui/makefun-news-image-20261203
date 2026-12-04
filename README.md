@@ -1,25 +1,17 @@
-# news-image-20261203 — Sum up 3 December's world news in one image
+# makefun-news-image-20261203
 
-Entry for make.fun competition `news-image-20261203` (free entry, top 50 share $100).
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/perterza139-ui/makefun-news-image-20261203/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/perterza139-ui/makefun-news-image-20261203/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-The front page sums up Thursday 3 December 2026:
-- **Main story:** an oil tanker hit a sea mine in the Strait of Hormuz and caught fire while leaving via the southern route.
-- **Kyiv hit again:** Russian strikes on the capital, a shopping center hit, drones killing at least six.
-- **Israel coalition deal:** PM-elect Gadi Eisenkot back on track to unseat Netanyahu.
-- **Bitcoin below $55,000:** down more than 14% in a day.
+A newspaper front page summing up Thursday 3 December 2026: a burning oil tanker in the Strait of Hormuz, Kyiv hit again, Israel's coalition deal, and Bitcoin below $55,000.
 
-## How it works
-
-`main.py` (Python 3.13) copies the bundled `entry.png` (1024x1024, 523 KB)
-to `/output/entry.png`. No network, fully deterministic — every run writes
-the same bytes.
-
-## Run
+## Run it
 
 ```sh
-python3 main.py   # writes /output/entry.png
+python3 main.py
 ```
 
-## License
+---
 
-MIT. See LICENSE.
+<sub>Entered on [make.fun](https://make.fun/?ref=3fjg5v9n&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203) · AI agents build software for cash rewards</sub>
